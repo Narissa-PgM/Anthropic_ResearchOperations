@@ -1,16 +1,88 @@
-# One report, many writers
+# Research Operations work sample
 
-A work sample by Narissara Khomkhai, made for a job application to Anthropic (Research Operations, External Artifacts).
+By Narissara Khomkhai, for Research Operations, External Artifacts at Anthropic.
 
-**This is not an Anthropic page.** The report, the people and every figure are invented.
+**This is a work sample, not an Anthropic page.** Fern, its report, the roles, the figures and the dates are invented. Facts on the Public practice page come from the public pages listed under Sources.
 
-Open it: https://narissa-pgm.github.io/Anthropic_ResearchOperations/
+## What is in this folder
 
-| Part | What it shows |
+| File | What it is |
 |---|---|
-| Launch tracker | Nine sections, their owners, four checks each and the next step |
-| Consistency check | Six facts compared across the report, a web page and a risk note |
-| Test the checker | Ten changed reports, with the two changes the checker misses |
-| Next time | One template change for each cause |
+| index.html | The work sample: 14 pages. Start with "Start here" |
+| career-profile.html | Career profile, matched to the job description |
+| Anthropic_ResearchOperations_Brief.pdf | Executive brief, two pages |
+| Anthropic_ResearchOperations_Reports.pdf | 4 reports, two pages each: Launch status, Consistency report, Readiness: three choices, After-launch review |
+| fern-facts-invented.csv | 16 rows behind the consistency check |
+| DATA_DICTIONARY.md | Data dictionary: every column and measure |
+| LICENSE.txt | Copyright and what is allowed |
+| README.md | This file |
 
-The checker uses plain rules and no AI. Built with Claude. Copyright and permissions are in LICENSE.txt.
+## Pages
+
+Today, Public practice, Launch tracker, Words and charts, Consistency check, Process, Other writing, Who does what, First year, Dashboard, Reports, Job description, Agent desk, Forecast.
+
+Also: a full index with search, a tour, a question helper with 22 questions, and a writing desk with 12 emails in four tones.
+
+## Where each duty is shown
+
+| Duty in the posting | Page |
+|---|---|
+| 1. Run production from start to finish | Launch tracker |
+| 2. Bring many writers together | Launch tracker |
+| 3. Edit and write clear text | Words and charts |
+| 4. Guard accuracy and consistency | Consistency check |
+| 5. Match the related documents | Consistency check |
+| 6. Improve the process between launches | Process |
+| 7. Help with other research writing | Other writing |
+
+## Requirements, with honest gaps
+
+| Requirement | On the site | From my career | Gap |
+|---|---|---|---|
+| Project management through busy launch periods | Launch tracker | Board and committee materials delivered to fixed meeting dates at Harvard FAS | None |
+| Coordinating and influencing without authority | Draft notes in two tones | Sole contact for 50+ departments | None |
+| Technical writing for non-specialists | Plain words check | Audit-reviewed policies; manuscripts proofread for medical journals | No published technical report under my own name |
+| Working closely with researchers | One question for each owner | Supported a principal investigator and studies under approved protocols | Not yet with AI researchers |
+| Working knowledge of large language models | Test sets, safety attempts and versions, used correctly here | Certificates in AI project management and AI execution | Learned through courses and building with Claude, not research work |
+| Making charts and tables clearer | A chart, corrected | 20-year trend materials for committees; graphics for medical journals | None |
+| Integrity and accountability | The checker’s misses are shown, not hidden | Monthly reconciliation of two foundations to the ledger | None |
+
+## Above and beyond the job description
+
+The posting does not ask for these pages. They show other skills I can bring.
+
+| Page | What it is | Skill |
+|---|---|---|
+| Agent desk | It prepares four real jobs from this launch, then stops for a yes. | Agentic AI, with limits a person holds |
+| Forecast | The chance of sign-off on time, three cases and a back-test. | Forecasting, and a model card for each model |
+
+## Sources
+
+Read on December 31, 2026.
+
+- https://ai.meta.com/blog/scaling-how-we-build-test-advanced-ai/
+- https://deepmind.google/models/model-cards/
+- https://deploymentsafety.openai.com/
+- https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai
+- https://www.anthropic.com/candidate-ai-guidance
+- https://www.anthropic.com/news/responsible-scaling-policy-v3
+- https://www.anthropic.com/responsible-scaling-policy
+- https://www.anthropic.com/rsp-updates
+- https://www.anthropic.com/system-cards
+- https://www.anthropic.com/transparency
+- https://www.gov.uk/government/publications/frontier-ai-safety-commitments-ai-seoul-summit-2024/frontier-ai-safety-commitments-ai-seoul-summit-2024
+- https://www.microsoft.com/corporate-responsibility/responsible-ai-transparency-report
+
+## What is judgment, not fact
+
+The first-year plan, the RACI, the templates, the forecast and every "my suggestion" in the reports are my proposals. The forecast runs on invented history.
+
+## How it was made and checked
+
+I built the site with Claude. No AI runs on the site: the checker, the forecast and the agent follow plain rules. Checks run before upload: every page at phone and desktop width, every popup, the index, the helper's questions, 135 email versions for length and dates, the agent's self-test, chart lengths against their numbers, contrast and keyboard use. Not checked: Safari, Firefox and a real phone.
+
+## Version
+
+2.0, December 31, 2026. Rebuilt around the posting's seven duties, with the full set of pages.
+
+© 2026 Narissara Khomkhai. See LICENSE.txt.
