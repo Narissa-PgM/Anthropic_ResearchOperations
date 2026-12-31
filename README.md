@@ -8,7 +8,7 @@ By Narissara Khomkhai, for Research Operations, External Artifacts at Anthropic.
 
 | File | What it is |
 |---|---|
-| index.html | The work sample: 15 pages. Start with "Start here" |
+| index.html | The work sample: 16 pages. Start with "Start here" |
 | career-profile.html | Career profile, matched to the job description |
 | Anthropic_ResearchOperations_Brief.pdf | Executive brief, two pages |
 | Anthropic_ResearchOperations_Reports.pdf | 4 reports, two pages each: Launch status, Consistency report, Readiness: three choices, After-launch review |
@@ -19,7 +19,7 @@ By Narissara Khomkhai, for Research Operations, External Artifacts at Anthropic.
 
 ## Pages
 
-Today, How it works, Public practice, Launch tracker, Words and charts, Consistency check, Process, Other writing, Who does what, First year, Dashboard, Reports, Job description, Agent desk, Forecast.
+Today, How it works, Public practice, Launch tracker, Words and charts, Consistency check, Frontier scale, Process, Other writing, Who does what, First year, Dashboard, Reports, Job description, Agent desk, Forecast.
 
 Also: a full index with search, a tour, a question helper with 22 questions, and a writing desk with 12 emails in four tones.
 
@@ -82,6 +82,8 @@ The first-year plan, the RACI, the templates, the forecast and every "my suggest
 I built the site with Claude. No AI runs on the site: the checker, the forecast and the agent follow plain rules. Checks run before upload: every page at phone and desktop width, every popup, the index, the helper's questions, 135 email versions for length and dates, the agent's self-test, the simulation against the exact sum, the trained model against a simple guess, chart lengths against their numbers, contrast and keyboard use. Not checked: Safari, Firefox and a real phone.
 
 ## Version
+
+2.2, December 31, 2026. After an outside review. The checker now gives four results (Verified, Conflict, Missing evidence, Approved exception), so a claim that vanished is never counted as agreeing. Every RACI task has exactly one accountable role. Each attention date comes from its own due date or gate. The drafts measure counts only drafts already due, by the day each arrived. New page, *Frontier scale*: 54 claims from 32 contributors, followed into four linked documents, with a late finding, a controlled change and a release that only a person can authorise. The forecast gained a sensitivity chart and two harder assumptions. The agent page is named an agentic workflow simulation and shows a six-agent proposal.
 
 2.1, December 31, 2026. Added moving pictures: a "How it works" stage, clay scenes, a ring of the 36 checks, a plan chart, a pace chart, a simulation of 5,000 launches and a small model trained and tested in the page. Motion stops when the reader's device asks for reduced motion.
 

@@ -1,17 +1,17 @@
-text_id,text,kind,owner,fact,value,fact_agrees,settles_it
-1,What Fern does,Section,Product lead,How often Fern is right,91%,no,Testing lead
-4,Test results,Section,Testing lead,How often Fern is right,89%,no,Testing lead
-10,Web page,Already public,Communications lead,How often Fern is right,91%,no,Testing lead
-1,What Fern does,Section,Product lead,How long questions are kept,none kept,no,Privacy lead
-6,Known limits,Section,Safety lead,How long questions are kept,30 days,no,Privacy lead
-7,Student privacy,Section,Privacy lead,How long questions are kept,30 days,no,Privacy lead
-10,Web page,Already public,Communications lead,How long questions are kept,none kept,no,Privacy lead
-5,Safety tests,Section,Safety lead,How often it makes up a source,4%,no,Outside review contact
-8,Outside review,Section,Outside review contact,How often it makes up a source,7%,no,Outside review contact
-11,Risk note,Related document,Safety lead,How often it makes up a source,4%,no,Outside review contact
-5,Safety tests,Section,Safety lead,The name for a false source,made-up sources,no,Safety lead
-6,Known limits,Section,Safety lead,The name for a false source,hallucinated citations,no,Safety lead
-1,What Fern does,Section,Product lead,Number of test questions,"1,200",yes,Testing lead
-4,Test results,Section,Testing lead,Number of test questions,"1,200",yes,Testing lead
-5,Safety tests,Section,Safety lead,Number of safety attempts,300,yes,Safety lead
-6,Known limits,Section,Safety lead,Number of safety attempts,300,yes,Safety lead
+text_id,text,kind,owner,fact,value,fact_agrees,settles_it,status
+1,What Fern does,Section,Product lead,How often Fern is right,91%,no,Testing lead,Conflict
+4,Test results,Section,Testing lead,How often Fern is right,89%,no,Testing lead,Conflict
+10,Web page,Already public,Communications lead,How often Fern is right,91%,no,Testing lead,Conflict
+1,What Fern does,Section,Product lead,How long questions are kept,none kept,no,Privacy lead,Conflict
+6,Known limits,Section,Safety lead,How long questions are kept,30 days,no,Privacy lead,Conflict
+7,Student privacy,Section,Privacy lead,How long questions are kept,30 days,no,Privacy lead,Conflict
+10,Web page,Already public,Communications lead,How long questions are kept,none kept,no,Privacy lead,Conflict
+5,Safety tests,Section,Safety lead,How often it makes up a source,4%,no,Outside review contact,Conflict
+8,Outside review,Section,Outside review contact,How often it makes up a source,7%,no,Outside review contact,Conflict
+11,Risk note,Related document,Safety lead,How often it makes up a source,4%,no,Outside review contact,Conflict
+5,Safety tests,Section,Safety lead,The name for a false source,made-up sources,no,Safety lead,Conflict
+6,Known limits,Section,Safety lead,The name for a false source,hallucinated citations,no,Safety lead,Conflict
+1,What Fern does,Section,Product lead,Number of test questions,"1,200",yes,Testing lead,Verified
+4,Test results,Section,Testing lead,Number of test questions,"1,200",yes,Testing lead,Verified
+5,Safety tests,Section,Safety lead,Number of safety attempts,300,yes,Safety lead,Verified
+6,Known limits,Section,Safety lead,Number of safety attempts,300,yes,Safety lead,Verified

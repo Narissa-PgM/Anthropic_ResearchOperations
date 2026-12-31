@@ -14,6 +14,7 @@ File: `fern-facts-invented.csv`. 16 rows: one for each place a shared fact appea
 | value | Words | What this text says about the fact | Read from the text |
 | fact_agrees | yes or no | Whether every text gives the same value, or says why it differs | Worked out by the checker |
 | settles_it | Words | The role that settles this fact | Invented |
+| status | Words | Verified, Conflict, Missing evidence or Approved exception | Worked out by the checker |
 
 ## Measures on the dashboard
 
@@ -21,9 +22,9 @@ File: `fern-facts-invented.csv`. 16 rows: one for each place a shared fact appea
 |---|---|---|---|---|
 | Sections finished | 1 of 9 | All | Section owners | A section counts only when its owner approved the final words. |
 | Facts that agree | 2 of 6 | All | Fact owners | The checker knows six facts. A person reads the rest. |
-| Drafts on time | 8 of 9 | All | Research Operations | A draft not yet due counts as on time. |
+| Drafts delivered on time | 6 of 8 | All | Research Operations | Only drafts already due are counted, each by the day it arrived. 1 draft is not due yet and not counted. |
 | Related documents that agree | 0 of 2 | All | Communications and safety leads | Two documents are checked here. A real launch has more. |
 | Drafts in plain words | 6 of 7 | All | Research Operations | The check counts long sentences and listed jargon. It cannot judge clarity. |
 | Checks done | 14 of 36 | All | Everyone | A plain count. It has no target before the sign-off day. |
-| Checker tests right | 8 of 10 | 9 | Research Operations | Ten tests is a small set. The two misses are listed. |
+| Checker tests right | 11 of 12 | 9 | Research Operations | Ten tests is a small set. The two misses are listed. |
 | Chance of sign-off on time | 33 of 100 | 80 | Release chair | A simple model on invented history. It informs the decision and does not make it. |
