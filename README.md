@@ -83,6 +83,8 @@ I built the site with Claude. No AI runs on the site: the checker, the forecast 
 
 ## Version
 
+2.3, December 31, 2026. The menu is now five groups. Each opens its pages in sub-groups, with the sections of every page under it, and nothing runs off the screen. The full index uses the same groups. The Frontier scale page can download its claim ledger.
+
 2.2, December 31, 2026. After an outside review. The checker now gives four results (Verified, Conflict, Missing evidence, Approved exception), so a claim that vanished is never counted as agreeing. Every RACI task has exactly one accountable role. Each attention date comes from its own due date or gate. The drafts measure counts only drafts already due, by the day each arrived. New page, *Frontier scale*: 54 claims from 32 contributors, followed into four linked documents, with a late finding, a controlled change and a release that only a person can authorise. The forecast gained a sensitivity chart and two harder assumptions. The agent page is named an agentic workflow simulation and shows a six-agent proposal.
 
 2.1, December 31, 2026. Added moving pictures: a "How it works" stage, clay scenes, a ring of the 36 checks, a plan chart, a pace chart, a simulation of 5,000 launches and a small model trained and tested in the page. Motion stops when the reader's device asks for reduced motion.
