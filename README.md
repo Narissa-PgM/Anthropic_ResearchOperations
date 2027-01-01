@@ -86,6 +86,8 @@ I built the site with Claude. No AI runs on the site: the checker, the forecast 
 
 ## Version
 
+3.7, January 1, 2027. Four additions on the sample’s own model. The *Portfolio view* opens with a board of programs, indicators, scenarios and gates. The *Scenario lab* adds a stress test of nine shocks and shows where the plan breaks. *Models, tested* adds calibration on a new cohort, before and after, and an independent recalculation of all 96 scenarios with a second simulation and an exact sum. Nordic paper is now the default colour theme, and navy and clay stays as a choice.
+
 3.6, December 31, 2026. The *Portfolio view* adds three pictures: what waits on what among the six documents, who is stretched against one week of time, and the amber readings that could turn red next. The links between documents are typed in and invented.
 
 3.5, December 31, 2026. The note to a fact’s owner on the *Consistency check* now has the writing desk’s four tones and three levels of urgency. Each of the twelve versions is a full message, and the facts in the middle never change.
