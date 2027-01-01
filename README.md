@@ -86,6 +86,8 @@ I built the site with Claude. No AI runs on the site: the checker, the forecast 
 
 ## Version
 
+3.6, December 31, 2026. The *Portfolio view* adds three pictures: what waits on what among the six documents, who is stretched against one week of time, and the amber readings that could turn red next. The links between documents are typed in and invented.
+
 3.5, December 31, 2026. The note to a fact’s owner on the *Consistency check* now has the writing desk’s four tones and three levels of urgency. Each of the twelve versions is a full message, and the facts in the middle never change.
 
 3.4, December 31, 2026. Three additions, all simulations. *Files and access* is a new page: who can open a draft before release, where it is kept and who is told, with a view-only preview and a log. The Agent desk shows how a working rule may change, only after a test and a person’s yes. *Risk and gates* shows what a new gate limit would touch, and waits for a person.
