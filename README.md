@@ -8,7 +8,7 @@ By Narissara Khomkhai, for Research Operations, External Artifacts at Anthropic.
 
 | File | What it is |
 |---|---|
-| index.html | The work sample: 18 pages. Start with "Start here" |
+| index.html | The work sample: 21 pages. Start with "Start here" |
 | career-profile.html | Career profile, matched to the job description |
 | Anthropic_ResearchOperations_Brief.pdf | Executive brief, two pages |
 | Anthropic_ResearchOperations_Reports.pdf | 8 reports, two pages each: Launch status, Consistency report, Readiness: three choices, After-launch review, Portfolio health, Risk indicators, 96-scenario summary, Go or no-go brief |
@@ -19,7 +19,7 @@ By Narissara Khomkhai, for Research Operations, External Artifacts at Anthropic.
 
 ## Pages
 
-Today, How it works, Public practice, A real system card, Launch tracker, Words and charts, Consistency check, Frontier scale, Process, Other writing, Who does what, First year, Dashboard, Reports, Job description, Agent desk, Forecast, Scenario lab.
+Today, How it works, Public practice, A real system card, Launch tracker, Words and charts, Consistency check, Frontier scale, Process, Other writing, Who does what, First year, Portfolio view, Risk and gates, Dashboard, Reports, Job description, Agent desk, Forecast, Scenario lab, Models, tested.
 
 Also: a full index with search, a tour, a question helper with 22 questions, and a writing desk with 12 emails in four tones.
 
@@ -55,7 +55,8 @@ The posting does not ask for these pages. They show other skills I can bring.
 |---|---|---|
 | Agent desk | It prepares four real jobs from this launch, then stops for a yes. | Agentic AI, with limits a person holds |
 | Forecast | The chance of sign-off on time, three cases and a back-test. | Forecasting, and a model card for each model |
-| Scenario lab | 96 scenarios, a learned go or no-go rule, and risk indicators for a portfolio. | Advanced models, each one tested |
+| Scenario lab | 96 scenarios for one report, and an optimizer that says where help does the most good. | Simulated, and checked |
+| Models, tested | A learned gate rule, a forest of trees, a survival model and a range on the forecast. | Each one tested |
 
 ## Sources
 
@@ -84,6 +85,14 @@ The first-year plan, the RACI, the templates, the forecast and every "my suggest
 I built the site with Claude. No AI runs on the site: the checker, the forecast and the agent follow plain rules. Checks run before upload: every page at phone and desktop width, every popup, the index, the helper's questions, 135 email versions for length and dates, the agent's self-test, the simulation against the exact sum, the trained model against a simple guess, chart lengths against their numbers, contrast and keyboard use. Not checked: Safari, Firefox and a real phone.
 
 ## Version
+
+3.2, December 31, 2026. The executive brief has a new section, *The portfolio today*, with five answers and the page that shows each.
+
+3.1, December 31, 2026. The Scenario lab is split into three short pages: *Risk and gates*, *Scenario lab* and *Models, tested*. Nothing was removed. The site has 21 pages.
+
+3.0, December 31, 2026. The Agent desk proposal is now eight simulated agents and one orchestrator, in place of six agents. A round can be run: each agent reports one finding counted from the sample, the orchestrator stops for a person, and every step is written to an audit log.
+
+2.9, December 31, 2026. New page, *Portfolio view*: six documents on one screen, a map of chance against open indicators, and a decision queue in which each row gives the reason, what is likely next, the action, who decides and by when, with a link to the record and the report.
 
 2.8, December 31, 2026. Scenario lab: an optimizer that places stand-in days on the Fern report, checked against a search of every possible plan; and a survival model of how long a step stays open, which keeps unfinished steps in and is tested against the known truth of its invented data.
 
