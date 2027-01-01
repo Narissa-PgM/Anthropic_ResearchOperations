@@ -8,10 +8,10 @@ By Narissara Khomkhai, for Research Operations, External Artifacts at Anthropic.
 
 | File | What it is |
 |---|---|
-| index.html | The work sample: 17 pages. Start with "Start here" |
+| index.html | The work sample: 18 pages. Start with "Start here" |
 | career-profile.html | Career profile, matched to the job description |
 | Anthropic_ResearchOperations_Brief.pdf | Executive brief, two pages |
-| Anthropic_ResearchOperations_Reports.pdf | 4 reports, two pages each: Launch status, Consistency report, Readiness: three choices, After-launch review |
+| Anthropic_ResearchOperations_Reports.pdf | 8 reports, two pages each: Launch status, Consistency report, Readiness: three choices, After-launch review, Portfolio health, Risk indicators, 96-scenario summary, Go or no-go brief |
 | fern-facts-invented.csv | 16 rows behind the consistency check |
 | DATA_DICTIONARY.md | Data dictionary: every column and measure |
 | LICENSE.txt | Copyright and what is allowed |
@@ -19,7 +19,7 @@ By Narissara Khomkhai, for Research Operations, External Artifacts at Anthropic.
 
 ## Pages
 
-Today, How it works, Public practice, A real system card, Launch tracker, Words and charts, Consistency check, Frontier scale, Process, Other writing, Who does what, First year, Dashboard, Reports, Job description, Agent desk, Forecast.
+Today, How it works, Public practice, A real system card, Launch tracker, Words and charts, Consistency check, Frontier scale, Process, Other writing, Who does what, First year, Dashboard, Reports, Job description, Agent desk, Forecast, Scenario lab.
 
 Also: a full index with search, a tour, a question helper with 22 questions, and a writing desk with 12 emails in four tones.
 
@@ -55,6 +55,7 @@ The posting does not ask for these pages. They show other skills I can bring.
 |---|---|---|
 | Agent desk | It prepares four real jobs from this launch, then stops for a yes. | Agentic AI, with limits a person holds |
 | Forecast | The chance of sign-off on time, three cases and a back-test. | Forecasting, and a model card for each model |
+| Scenario lab | 96 scenarios, a learned go or no-go rule, and risk indicators for a portfolio. | Advanced models, each one tested |
 
 ## Sources
 
@@ -83,6 +84,14 @@ The first-year plan, the RACI, the templates, the forecast and every "my suggest
 I built the site with Claude. No AI runs on the site: the checker, the forecast and the agent follow plain rules. Checks run before upload: every page at phone and desktop width, every popup, the index, the helper's questions, 135 email versions for length and dates, the agent's self-test, the simulation against the exact sum, the trained model against a simple guess, chart lengths against their numbers, contrast and keyboard use. Not checked: Safari, Firefox and a real phone.
 
 ## Version
+
+2.8, December 31, 2026. Scenario lab: an optimizer that places stand-in days on the Fern report, checked against a search of every possible plan; and a survival model of how long a step stays open, which keeps unfinished steps in and is tested against the known truth of its invented data.
+
+2.7, December 31, 2026. Scenario lab: eight risk indicators on each document, each with an owner, limits, an escalation route, a first sign, an action and what remains; and six gates, of which the tracker’s four dated gates are gates 2 to 5. “Conditional go” is not offered at sign-off or release.
+
+2.6, December 31, 2026. Four more reports, counted from the Scenario lab: Portfolio health, Risk indicators, 96-scenario summary, and Go or no-go brief. The reports PDF now has 16 pages.
+
+2.5, December 31, 2026. New page, *Scenario lab*: risk indicators for six documents at project, program and portfolio level with one gate rule; 96 scenarios for the Fern report (demand, capacity, evidence and release window), each simulated 5,000 times, with finish dates for 50, 80 and 90 in 100 launches and a mandatory hold when a critical issue is open; a decision tree that learns a go or no-go rule and is tested on scenarios it did not see; a forest of 30 trees compared with the first model; and a range on the forecast from a Beta model.
 
 2.4, December 31, 2026. After a second review. The landing page now shows the late draft and each disagreeing fact with its values, and lists where every number is counted. The Launch tracker shows the steps, owners and dates that would turn “Not yet” into “Yes”. The Consistency check and Words and charts pages each open with the matching story from my application. The question box has five new answers and was tested with skeptical questions. Two 2026 holidays were added to the calendar.
 
