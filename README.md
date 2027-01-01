@@ -8,7 +8,7 @@ By Narissara Khomkhai, for Research Operations, External Artifacts at Anthropic.
 
 | File | What it is |
 |---|---|
-| index.html | The work sample: 16 pages. Start with "Start here" |
+| index.html | The work sample: 17 pages. Start with "Start here" |
 | career-profile.html | Career profile, matched to the job description |
 | Anthropic_ResearchOperations_Brief.pdf | Executive brief, two pages |
 | Anthropic_ResearchOperations_Reports.pdf | 4 reports, two pages each: Launch status, Consistency report, Readiness: three choices, After-launch review |
@@ -19,7 +19,7 @@ By Narissara Khomkhai, for Research Operations, External Artifacts at Anthropic.
 
 ## Pages
 
-Today, How it works, Public practice, Launch tracker, Words and charts, Consistency check, Frontier scale, Process, Other writing, Who does what, First year, Dashboard, Reports, Job description, Agent desk, Forecast.
+Today, How it works, Public practice, A real system card, Launch tracker, Words and charts, Consistency check, Frontier scale, Process, Other writing, Who does what, First year, Dashboard, Reports, Job description, Agent desk, Forecast.
 
 Also: a full index with search, a tour, a question helper with 22 questions, and a writing desk with 12 emails in four tones.
 
@@ -65,6 +65,7 @@ Read on December 31, 2026.
 - https://deploymentsafety.openai.com/
 - https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai
 - https://www.anthropic.com/candidate-ai-guidance
+- https://www.anthropic.com/claude-opus-4-5-system-card
 - https://www.anthropic.com/news/responsible-scaling-policy-v3
 - https://www.anthropic.com/responsible-scaling-policy
 - https://www.anthropic.com/rsp-updates
@@ -83,7 +84,9 @@ I built the site with Claude. No AI runs on the site: the checker, the forecast 
 
 ## Version
 
-2.3, December 31, 2026. The menu is now five groups. Each opens its pages in sub-groups, with the sections of every page under it, and nothing runs off the screen. The full index uses the same groups. The Frontier scale page can download its claim ledger.
+2.4, December 31, 2026. After a second review. The landing page now shows the late draft and each disagreeing fact with its values, and lists where every number is counted. The Launch tracker shows the steps, owners and dates that would turn “Not yet” into “Yes”. The Consistency check and Words and charts pages each open with the matching story from my application. The question box has five new answers and was tested with skeptical questions. Two 2026 holidays were added to the calendar.
+
+2.3, December 31, 2026. New page, *A real system card*: the public Claude Opus 4.5 System Card read as a production job, with real counts of its pages, headings and post-release changes. The menu is now five groups. Each opens its pages in sub-groups, with the sections of every page under it, and nothing runs off the screen. The full index uses the same groups. The Frontier scale page can download its claim ledger.
 
 2.2, December 31, 2026. After an outside review. The checker now gives four results (Verified, Conflict, Missing evidence, Approved exception), so a claim that vanished is never counted as agreeing. Every RACI task has exactly one accountable role. Each attention date comes from its own due date or gate. The drafts measure counts only drafts already due, by the day each arrived. New page, *Frontier scale*: 54 claims from 32 contributors, followed into four linked documents, with a late finding, a controlled change and a release that only a person can authorise. The forecast gained a sensitivity chart and two harder assumptions. The agent page is named an agentic workflow simulation and shows a six-agent proposal.
 
