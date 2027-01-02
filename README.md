@@ -84,12 +84,12 @@ The first-year plan, the RACI, the templates, the forecast and every "my suggest
 
 I built the site with Claude and many other tools. No AI runs on the site: the checker, the forecast and the agent follow plain rules. Checks run before upload: every page at phone and desktop width, every popup, the index, the helper's questions, 135 email versions for length and dates, the agent's self-test, the simulation against the exact sum, the trained model against a simple guess, chart lengths against their numbers, contrast and keyboard use. Not checked: Safari, Firefox and a real phone.
 
-The platform evolved from a foundational rebuild into an interactive, 21-page portfolio and risk simulation tool.
+The platform evolved from a foundational rebuild into an interactive, 23-page portfolio and risk simulation tool.
 
 Key Milestones & Themes
 
 • Core Architecture & Navigation
-	• Rebuilt the site around seven core job duties, organizing 21 pages into a five-group menu alongside a 16-page downloadable PDF report suite.
+	• Rebuilt the site around seven core job duties, organizing 23 pages under plain page links alongside a 22-page downloadable PDF report suite.
 	• Incorporated outside review feedback to tighten data integrity—preventing missing claims from counting as verified, enforcing single accountability in RACI tasks, and adding a "The portfolio today" executive summary.
 • Portfolio & Risk Management
 	• Launched the Portfolio view to track six documents across project, program, and portfolio levels.
