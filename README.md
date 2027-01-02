@@ -19,7 +19,7 @@ By Narissara Khomkhai, for Research Operations, External Artifacts at Anthropic.
 
 ## Pages
 
-Today, How it works, Public practice, A real system card, Launch tracker, Words and charts, Consistency check, Frontier scale, Files and access, Process, Other writing, Who does what, First year, Portfolio view, Risk and gates, Dashboard, Reports, Job description, Agent desk, Forecast, Scenario lab, Models, tested.
+Today, How it works, Public practice, A real system card, Job description, Launch tracker, Words and charts, Consistency check, Frontier scale, Files and access, Process, Other writing, Who does what, First year, Portfolio view, Risk and gates, Dashboard, Reports, Job description, Agent desk, Forecast, Scenario lab, Models, tested.
 
 Also: a full index with search, a tour, a question helper with 22 questions, and a writing desk with 12 emails in four tones.
 
