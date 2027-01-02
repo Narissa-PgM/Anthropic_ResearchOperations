@@ -11,7 +11,7 @@ By Narissara Khomkhai, for Research Operations, External Artifacts at Anthropic.
 | index.html | The work sample: 22 pages. Start with "Start here" |
 | career-profile.html | Career profile, matched to the job description |
 | Anthropic_ResearchOperations_Brief.pdf | Executive brief, two pages |
-| Anthropic_ResearchOperations_Reports.pdf | 8 reports, two pages each: Launch status, Consistency report, Readiness: three choices, After-launch review, Portfolio health, Risk indicators, 96-scenario summary, Go or no-go brief |
+| Anthropic_ResearchOperations_Reports.pdf | 14 reports, 22 pages: Launch status, Consistency report, Readiness: three choices, After-launch review, Portfolio health, Risk indicators, 96-scenario summary, Go or no-go brief, Morning list, Page for one section owner, Related documents check, Plain words check, Checker test report, Correction note |
 | fern-facts-invented.csv | 16 rows behind the consistency check |
 | DATA_DICTIONARY.md | Data dictionary: every column and measure |
 | LICENSE.txt | Copyright and what is allowed |
