@@ -26,5 +26,5 @@ File: `fern-facts-invented.csv`. 16 rows: one for each place a shared fact appea
 | Related documents that agree | 0 of 2 | All | Communications and safety leads | Two documents are checked here. A real launch has more. |
 | Drafts in plain words | 6 of 7 | All | Research Operations | The check counts long sentences and listed jargon. It cannot judge clarity. |
 | Checks done | 14 of 36 | All | Everyone | A plain count. It has no target before the sign-off day. |
-| Checker tests right | 11 of 12 | 9 | Research Operations | Ten tests is a small set. The two misses are listed. |
+| Checker tests right | 11 of 12 | 9 | Research Operations | 12 tests is a small set. The miss is listed. |
 | Chance of sign-off on time | 33 of 100 | 80 | Release chair | A simple model on invented history. It informs the decision and does not make it. |
